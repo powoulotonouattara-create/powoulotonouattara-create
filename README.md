@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bonjour, je suis Fatoumata 👋
 
-<!--
-**powoulotonouattara-create/powoulotonouattara-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** basée à Paris, actuellement **media trader programmatique (Amazon DSP)**.
+Après une première expérience en data analyse, je travaille aujourd'hui au cœur des campagnes
+publicitaires — budgets, pacing, KPI — et j'utilise la data pour les comprendre et les optimiser.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
+- **Analyse & data :** Python (pandas, matplotlib), SQL
+- **Visualisation :** dashboards web (HTML/JS, Chart.js)
+- **Métier :** Amazon DSP, KPI média (CPM, CTR, ROAS, VCR), pacing budgétaire
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projets
+*En cours de construction — à venir :*
+- 📊 Analyseur de rapports de campagnes (Python)
+- 🗄️ Base SQL de campagnes publicitaires
+- 📈 Dashboard de performance en ligne (HTML/JS)
+
+## 📫 Me contacter
+[LinkedIn](https://www.linkedin.com/in/powouloton-fatoumata-ouattara-8690261a5)
